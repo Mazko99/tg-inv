@@ -1,0 +1,6 @@
+idx,label,username,user_id,phone,stage,reason
+1,leoleoleo19,leoleoleo19,14603,,group,not_mutual_contact
+1,leoleoleo19,leoleoleo19,14603,,channel,skipped_due_group_result
+2,Albert_1984_Albert,Albert_1984_Albert,18776,,group,not_mutual_contact
+2,Albert_1984_Albert,Albert_1984_Albert,18776,,channel,skipped_due_group_result
+3,Steeel_Rat,Steeel_Rat,20330,,resolve,Steeel_Rat: not-user entity (Channel); Steeel_Rat: not-user peer (InputPeerChannel); 20330: get_entity failed (Could not find the input entity for PeerUser(user_id=20330) (PeerUser). Please read https://docs.telethon.dev/en/stable/concepts/entities.html to find out more details.); 20330: get_input_entity failed (Could not find the input entity for PeerUser(user_id=20330) (PeerUser). Please read https://docs.telethon.dev/en/stable/concepts/entities.html to find out more details.)
